@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dreamskeep</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!--JQUERY -->
+    <script src="https://code.jquery.com/jquery-4.0.0.js"
+        integrity="sha256-9fsHeVnKBvqh3FB2HYu7g2xseAZ5MlN6Kz/qnkASV8U=" crossorigin="anonymous"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet">
+
+    <link href="style.css" rel="stylesheet" />
+
+</head>
+
+<body>
+    <div id="container" class="flex flex-col h-screen justify-between bg-[#12101E]">
+
+        <div class="flex flex-col inline-full max-inline-3/4 max-w-4xl mx-auto" id="content">
+
+            <label class="" id="dark-mode">
+                <input type="checkbox" value="" class="sr-only peer">
+                <div
+                    class="w-9 h-5 bg-[#232132] peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-brand-soft dark:peer-focus:ring-brand-soft rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-buffer after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-[#6C7B9A] after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-brand">
+                </div>
+                <span class="select-none ms-3"></span>
+            </label>
+
+            <div id="dj" class="inline-full max-inline-3/4 max-w-4xl mx-auto">
+
+                <h1 class="pt-serif-bold text-10 text-[#E6EDED]">Dream Journal</h1>
+
+                <div>
+                    <h2 class="pt-serif-bold text-16 text-[#E6EDED]">Dream Title</h2>
+                    <input
+                        class="atkinson-hyperlegible-next-regular w-full max-w-4xl bg-[#232132] placeholder:text-[#7B7C86] text-[#E6EDED] text-14 border border-[#5B6178] rounded-[24px] px-3 py-2"
+                        placeholder="Type here...">
+
+                    <h2 class="pt-serif-bold text-16 text-[#E6EDED]">What was your dream about?</h2>
+                    <input
+                        class="atkinson-hyperlegible-next-regular w-full max-w-4xl bg-[#232132] placeholder:text-[#7B7C86] text-[#E6EDED] text-14 border border-[#5B6178] rounded-[24px] px-3 py-2"
+                        placeholder="Type here...">
+                </div>
+
+                <div id="Lucidity">
+
+                    <h2 class="pt-serif-bold text-18 text-[#E6EDED]">Lucidity</h2>
+
+                    <div class="w-full max-w-4xl flex-row inline-flex ">
+                        <button
+                            class="atkinson-hyperlegible-next-regular flex justify-center basis-1/5 text-12 text-[#E6EDED] bg-[#232132] border border-[#5B6178] rounded-[24px] px-6 py-2">1</button>
+                        <button
+                            class="atkinson-hyperlegible-next-regular flex justify-center basis-1/5 text-12 text-[#E6EDED] bg-[#232132] border border-[#5B6178] rounded-[24px] px-6 py-2">2</button>
+                        <button
+                            class="atkinson-hyperlegible-next-regular flex justify-center basis-1/5 text-12 text-[#E6EDED] bg-[#232132] border border-[#5B6178] rounded-[24px] px-6 py-2">3</button>
+                        <button
+                            class="atkinson-hyperlegible-next-regular flex justify-center basis-1/5 text-12 text-[#E6EDED] bg-[#232132] border border-[#5B6178] rounded-[24px] px-6 py-2">4</button>
+                        <button
+                            class="atkinson-hyperlegible-next-regular flex justify-center basis-1/5 text-12 text-[#E6EDED] bg-[#232132] border border-[#5B6178] rounded-[24px] px-6 py-2">5</button>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div id="method-journal">
+                <h2 class="pt-serif-bold text-16 text-[#E6EDED]">Method Journal</h2>
+
+                <div id="wild">
+                    <h3 class="pt-serif-bold text-16 text-[#5FB3F6]">Wake-Initiated Lucid Dreaming (WILD)</h3>
+                    <h4 class="atkinson-hyperlegible-next-semibold text-16 text-[#E6EDED]">Strategies Used</h4>
+                    <ul class="list-disc atkinson-hyperlegible-next-regular text-14 text-[#E6EDED] px-6">
+                        <li>Counting by multiples of 2</li>
+                        <li>Focus on preferred dream</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="footer columns-4 bg-[#080712] flex justify-center">
+            <span class="atkinson-hyperlegible-next-regular flex text-12 text-[#A8D8FF] object-contain">
+
+                <a class="size-[90px] content-center text-center" href="index.html">
+                    <img class="mx-auto" src="images/home.svg">Home</a>
+                <a class="size-[90px] content-center text-center" href="journal.html">
+                    <img class="mx-auto" src="images/journal.svg">Journal</a>
+                <a class="size-[90px] content-center text-center" href="methods.html">
+                    <img class="mx-auto" src="images/methods.svg">Methods</a>
+                <a class="size-[90px] content-center text-center" href="profile.html">
+                    <img class="mx-auto" src="images/user.svg">Profile</a>
+
+            </span>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

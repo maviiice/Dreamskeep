@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dreamskeep</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!--JQUERY -->
+    <script src="https://code.jquery.com/jquery-4.0.0.js"
+        integrity="sha256-9fsHeVnKBvqh3FB2HYu7g2xseAZ5MlN6Kz/qnkASV8U=" crossorigin="anonymous"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet">
+
+    <link href="style.css" rel="stylesheet" />
+
+</head>
+
+<body>
+    <div id="container" class="flex flex-col h-screen justify-between bg-[#12101E]">
+
+        <label id="dark-mode">
+            <input type="checkbox" value="" class="sr-only peer">
+            <div
+                class="w-9 h-5 bg-[#232132] peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-brand-soft dark:peer-focus:ring-brand-soft rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-buffer after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-[#6C7B9A] after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-brand">
+            </div>
+            <span class="select-none ms-3"></span>
+        </label>
+
+        <div class="footer columns-4 bg-[#080712] flex justify-center">
+            <span class="atkinson-hyperlegible-next-regular flex text-12 text-[#A8D8FF] object-contain">
+
+                <a class="size-[90px] content-center" href="index.html">
+                    <img src="images/home.svg">Home</a>
+                <a class="size-[90px] content-center" href="journal.html">
+                    <img src="images/journal.svg">Journal</a>
+                <a class="size-[90px] content-center" href="methods.html">
+                    <img src="images/methods.svg">Methods</a>
+                <a class="size-[90px] content-center" href="profile.html">
+                    <img src="images/user.svg">Profile</a>
+
+            </span>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
