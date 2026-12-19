@@ -24,32 +24,99 @@
 </head>
 
 <body>
-    <div id="container" class="flex flex-col h-screen justify-between bg-[#12101E]">
+    <div id="container" class="flex flex-col justify-between h-screen bg-[#12101E]">
 
-        <label id="dark-mode">
-            <input type="checkbox" value="" class="sr-only peer">
-            <div
-                class="w-9 h-5 bg-[#232132] peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-brand-soft dark:peer-focus:ring-brand-soft rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-buffer after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-[#6C7B9A] after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-brand">
+        <img class="w-screen mt-6" src="images/DreamsKeep.svg"></img>
+
+        <div id="content" class="inline-full max-inline-3/4 max-w-4xl mx-auto static">
+
+            <div id="dark-mode" class="relative inline-block w-11 h-5 flex my-6 ">
+                <input checked id="switch-component" type="checkbox"
+                    class="peer appearance-none w-11 h-5 bg-[#232132] rounded-full checked:bg-[#232132] cursor-pointer transition-colors duration-300" />
+                <label for="switch-component"
+                    class="absolute top-0 left-1 w-5 h-5 bg-[#887846]  rounded-full shadow-sm transition-transform duration-300 peer-checked:translate-x-5 peer-checked:bg-[#6C7B9A] cursor-pointer">
+                </label>
             </div>
-            <span class="select-none ms-3"></span>
-        </label>
 
-        <div class="footer columns-4 bg-[#080712] flex justify-center">
-            <span class="atkinson-hyperlegible-next-regular flex text-12 text-[#A8D8FF] object-contain">
+            <div id="method-journal" class="w-full max-w-4xl mx-auto mb-4">
 
-                <a class="size-[90px] content-center" href="index.html">
-                    <img src="images/home.svg">Home</a>
-                <a class="size-[90px] content-center" href="journal.html">
-                    <img src="images/journal.svg">Journal</a>
-                <a class="size-[90px] content-center" href="methods.html">
-                    <img src="images/methods.svg">Methods</a>
-                <a class="size-[90px] content-center" href="profile.html">
-                    <img src="images/user.svg">Profile</a>
+                <h2 class="pt-serif-bold text-16 text-[#E6EDED] mb-3">Method Journal</h2>
 
-            </span>
+                <div id="dreams" class="flex-row inline-flex w-full">
+
+                    <div class="bg-[#1A1828] rounded-[24px] w-full px-4 py-2 mr-2">
+
+                        <h4 class="atkinson-hyperlegible-next-semibold text-12 text-[#E6EDED]">False awakening</h3>
+
+                            <p class="atkinson-hyperlegible-next-light text-10 text-[#E6EDED]">I woke up and looked
+                                around the room, but...</p>
+                    </div>
+
+                    <div class="bg-[#1A1828] rounded-[24px] w-full px-4 py-2">
+
+                        <h4 class="atkinson-hyperlegible-next-semibold text-12 text-[#E6EDED]">The tooth one</h3>
+
+                            <p class="atkinson-hyperlegible-next-light text-10 text-[#E6EDED]">I looked down at my
+                                hands and I was holding...</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="alarms" class="w-full max-w-4xl mx-auto">
+
+                <h2 class="pt-serif-bold text-16 text-[#E6EDED] mb-3">Alarms</h2>
+
+                <div class="flex flex-col inline-flex w-full">
+
+                    <div id="a1" class="bg-[#232132] rounded-[24px] px-4 py-2 mb-2">
+
+                        <h4 class="atkinson-hyperlegible-next-medium text-16 text-[#A8D8FF]">Next Reality Check</h3>
+
+                            <div class="flex-row inline-flex items-baseline text-[#E6EDED] mt-[-6px]">
+
+                                <h3 class="pt-serif-regular text-[40px]">6:00</h3>
+
+                                <p class="pt-serif-regular text-[15px]">pm</p>
+                            </div>
+                    </div>
+
+                    <div id="a2" class="bg-[#232132] rounded-[24px] px-4 py-2 mb-2">
+
+                        <h4 class="atkinson-hyperlegible-next-medium text-16 text-[#657C98]">Wake Back to Bed</h3>
+
+                            <div class="flex-row inline-flex items-baseline text-[#84878F] mt-[-6px]">
+
+                                <h3 class="pt-serif-regular text-[40px]">6:00</h3>
+
+                                <p class="pt-serif-regular text-[15px]">pm</p>
+                            </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <button id="record"
+                class="atkinson-hyperlegible-next-bold text-12 text-18 text-[#080712] bg-[#5FB3F6] rounded-[24px] w-fit py-3 px-4 fixed bottom-30 active:bg-[#A8D8FF]">
+                <a href="record dream.html">+ Record Dream</a>
+            </button>
 
         </div>
 
+        <div class="my-40">a</div>
+
+        <div class="footer columns-4 bg-[#080712] flex justify-center fixed bottom-0 w-full">
+            <span class="atkinson-hyperlegible-next-regular flex text-12 text-[#A8D8FF]">
+                <a class="size-[90px] content-center text-center" href="index.html">
+                    <img class="mx-auto" src="images/home.svg">Home</a>
+                <a class="size-[90px] content-center text-center" href="#">
+                    <img class="mx-auto" src="images/journal.svg">Journal</a>
+                <a class="size-[90px] content-center text-center" href="methods.html">
+                    <img class="mx-auto" src="images/methods.svg">Methods</a>
+                <a class="size-[90px] content-center text-center" href="#">
+                    <img class="mx-auto" src="images/user.svg">Profile</a>
+            </span>
+        </div>
     </div>
 
 </body>

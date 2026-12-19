@@ -24,86 +24,118 @@
 </head>
 
 <body>
-    <div id="container" class="flex flex-col h-screen justify-between bg-[#12101E]">
+    <div id="container" class="flex flex-col justify-between h-full bg-[#12101E]">
 
-        <div class="flex flex-col inline-full max-inline-3/4 max-w-4xl mx-auto" id="content">
+        <img class="w-screen content-center mt-6" src="images/DreamsKeep.svg"></img>
+        
+        <div id="content" class="inline-full max-inline-3/4 max-w-4xl mx-auto static">
 
-            <label class="" id="dark-mode">
-                <input type="checkbox" value="" class="sr-only peer">
-                <div
-                    class="w-9 h-5 bg-[#232132] peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-brand-soft dark:peer-focus:ring-brand-soft rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-buffer after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-[#6C7B9A] after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-brand">
-                </div>
-                <span class="select-none ms-3"></span>
-            </label>
+            <div id="dark-mode" class="relative inline-block w-11 h-5 flex my-6 ">
+                <input checked id="switch-component" type="checkbox"
+                    class="peer appearance-none w-11 h-5 bg-[#232132] rounded-full checked:bg-[#232132] cursor-pointer transition-colors duration-300" />
+                <label for="switch-component"
+                    class="absolute top-0 left-1 w-5 h-5 bg-[#887846]  rounded-full shadow-sm transition-transform duration-300 peer-checked:translate-x-5 peer-checked:bg-[#6C7B9A] cursor-pointer">
+                </label>
+            </div>
 
-            <div id="dj" class="inline-full max-inline-3/4 max-w-4xl mx-auto">
+            <div id="method-journal" class="w-full max-w-4xl mx-auto mb-4">
 
-                <h1 class="pt-serif-bold text-10 text-[#E6EDED]">Dream Journal</h1>
+                <h2 class="pt-serif-bold text-[18px] text-[#E6EDED] ">Lucid Dreaming Methods</h2>
 
-                <div>
-                    <h2 class="pt-serif-bold text-16 text-[#E6EDED]">Dream Title</h2>
-                    <input
-                        class="atkinson-hyperlegible-next-regular w-full max-w-4xl bg-[#232132] placeholder:text-[#7B7C86] text-[#E6EDED] text-14 border border-[#5B6178] rounded-[24px] px-3 py-2"
-                        placeholder="Type here...">
+                <h3 class="pt-serif-bold text-[16px] text-[#E6EDED] my-3">While Awake</h3>
 
-                    <h2 class="pt-serif-bold text-16 text-[#E6EDED]">What was your dream about?</h2>
-                    <input
-                        class="atkinson-hyperlegible-next-regular w-full max-w-4xl bg-[#232132] placeholder:text-[#7B7C86] text-[#E6EDED] text-14 border border-[#5B6178] rounded-[24px] px-3 py-2"
-                        placeholder="Type here...">
-                </div>
+                <div id="dreams" class="flex-col inline-flex w-full">
 
-                <div id="Lucidity">
+                    <div class="bg-[#1A1828] rounded-[24px] w-full px-4 py-2 mb-3">
 
-                    <h2 class="pt-serif-bold text-18 text-[#E6EDED]">Lucidity</h2>
+                        <h4 class="pt-serif-bold text-[16px] text-[#5FB3F6] mb-3">Reality Testing</h3>
 
-                    <div class="w-full max-w-4xl flex-row inline-flex ">
-                        <button
-                            class="atkinson-hyperlegible-next-regular flex justify-center basis-1/5 text-12 text-[#E6EDED] bg-[#232132] border border-[#5B6178] rounded-[24px] px-6 py-2">1</button>
-                        <button
-                            class="atkinson-hyperlegible-next-regular flex justify-center basis-1/5 text-12 text-[#E6EDED] bg-[#232132] border border-[#5B6178] rounded-[24px] px-6 py-2">2</button>
-                        <button
-                            class="atkinson-hyperlegible-next-regular flex justify-center basis-1/5 text-12 text-[#E6EDED] bg-[#232132] border border-[#5B6178] rounded-[24px] px-6 py-2">3</button>
-                        <button
-                            class="atkinson-hyperlegible-next-regular flex justify-center basis-1/5 text-12 text-[#E6EDED] bg-[#232132] border border-[#5B6178] rounded-[24px] px-6 py-2">4</button>
-                        <button
-                            class="atkinson-hyperlegible-next-regular flex justify-center basis-1/5 text-12 text-[#E6EDED] bg-[#232132] border border-[#5B6178] rounded-[24px] px-6 py-2">5</button>
+                            <p class="atkinson-hyperlegible-next-light text-[14px] text-[#E6EDED]">Create a habit for
+                                checking if you are dreaming or not so that you are automatically able to do it in
+                                dreams in order to become lucid.</p>
+
+                            <h5 class="atkinson-hyperlegible-next-semibold text-[16px] text-[#E6EDED] mt-2 mb-1">Alarms
+                            </h5>
+
+                            <p class="atkinson-hyperlegible-next-light text-[14px] text-[#E6EDED]">Set alarms throughout
+                                the day to create a habit of checking things like clocks, hands or text, as they will
+                                usually appear distorted in dreams.</p>
+
+                            <p class="atkinson-hyperlegible-next-light text-[14px] text-[#84878F] my-2">Read More</p>
 
                     </div>
+
+                    <div class="bg-[#1A1828] rounded-[24px] w-full px-4 py-2 mb-3">
+
+                        <h4 class="pt-serif-bold text-[16px] text-[#5FB3F6] mb-3">Dream Journal</h3>
+
+                            <p class="atkinson-hyperlegible-next-light text-[14px] text-[#E6EDED]">Writing down dreams
+                                as soon as you wake up helps retain the memories of it, and makes it more likely that
+                                you will remember subsequent dreams.</p>
+
+                            <p class="atkinson-hyperlegible-next-light text-[14px] text-[#84878F] my-2">Read More</p>
+
+                    </div>
+
+                </div>
+
+                <h3 class="pt-serif-bold text-[16px] text-[#E6EDED] my-3">While Asleep</h3>
+
+                <div class="bg-[#1A1828] rounded-[24px] w-full px-4 py-2 mb-3">
+
+                    <h4 class="pt-serif-bold text-[16px] text-[#5FB3F6] mb-3">Wake-Initiated Lucid Dreaming (WILD)</h3>
+
+                        <p class="atkinson-hyperlegible-next-light text-[14px] text-[#E6EDED]">Maintaining awareness
+                            when you fall asleep so that you are lucid when you begin dreaming.</p>
+
+                        <p class="atkinson-hyperlegible-next-light text-[14px] text-[#84878F] my-2">Read More</p>
+
+                </div>
+
+                <div class="bg-[#1A1828] rounded-[24px] w-full px-4 py-2 mb-3">
+
+                    <h4 class="pt-serif-bold text-[16px] text-[#5FB3F6] mb-3">Mnemonic Induction of Lucid Dreams (MILD)
+                        </h3>
+
+                        <p class="atkinson-hyperlegible-next-light text-[14px] text-[#E6EDED]">Associate a dream
+                            activity (dreamsign) with becoming aware that its happening in a dream.</p>
+                        <p class="atkinson-hyperlegible-next-light text-[14px] text-[#E6EDED] mt-2">Ex: “I am flying,
+                            therefore I must be dreaming" Think about it before falling asleep to
+                            induce it.</p>
+
+                        <p class="atkinson-hyperlegible-next-light text-[14px] text-[#84878F] my-2">Read More</p>
+
+                </div>
+
+                <div class="bg-[#1A1828] rounded-[24px] w-full px-4 py-2 mb-3">
+
+                    <h4 class="pt-serif-bold text-[16px] text-[#5FB3F6] mb-3">Wake Back to Bed (WBTB)</h3>
+
+                        <p class="atkinson-hyperlegible-next-light text-[14px] text-[#E6EDED]">Wake up, then go back to
+                            bed in order to slip into dreaming much easier.</p>
+
+                        <p class="atkinson-hyperlegible-next-light text-[14px] text-[#84878F] my-2">Read More</p>
+
                 </div>
 
             </div>
 
-            <div id="method-journal">
-                <h2 class="pt-serif-bold text-16 text-[#E6EDED]">Method Journal</h2>
+            <div class="my-10">a</div>
 
-                <div id="wild">
-                    <h3 class="pt-serif-bold text-16 text-[#5FB3F6]">Wake-Initiated Lucid Dreaming (WILD)</h3>
-                    <h4 class="atkinson-hyperlegible-next-semibold text-16 text-[#E6EDED]">Strategies Used</h4>
-                    <ul class="list-disc atkinson-hyperlegible-next-regular text-14 text-[#E6EDED] px-6">
-                        <li>Counting by multiples of 2</li>
-                        <li>Focus on preferred dream</li>
-                    </ul>
-                </div>
-
-            </div>
         </div>
 
-        <div class="footer columns-4 bg-[#080712] flex justify-center">
-            <span class="atkinson-hyperlegible-next-regular flex text-12 text-[#A8D8FF] object-contain">
-
+        <div class="footer columns-4 bg-[#080712] flex justify-center fixed bottom-0 w-full">
+            <span class="atkinson-hyperlegible-next-regular flex text-12 text-[#A8D8FF]">
                 <a class="size-[90px] content-center text-center" href="index.html">
                     <img class="mx-auto" src="images/home.svg">Home</a>
-                <a class="size-[90px] content-center text-center" href="journal.html">
+                <a class="size-[90px] content-center text-center" href="#">
                     <img class="mx-auto" src="images/journal.svg">Journal</a>
                 <a class="size-[90px] content-center text-center" href="methods.html">
                     <img class="mx-auto" src="images/methods.svg">Methods</a>
-                <a class="size-[90px] content-center text-center" href="profile.html">
+                <a class="size-[90px] content-center text-center" href="#">
                     <img class="mx-auto" src="images/user.svg">Profile</a>
-
             </span>
-
         </div>
-
     </div>
 
 </body>
